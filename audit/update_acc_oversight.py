@@ -55,4 +55,4 @@ wrds_update_pq("feed89_pcaob_report", "audit",
 wrds_update_pq("feed91_aaer", "audit",
                col_types={"aaer_event_key": "int32",
                           "first_release_fkey": "int32",
-                          "most_recent_release_fkey": "boolean"})
+                          "most_recent_release_fkey": "int32"})

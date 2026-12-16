@@ -46,13 +46,10 @@ wrds_update_pq("sec_divid", "comp")
 wrds_update_pq("sec_history", "comp")
 wrds_update_pq("security", "comp")
 wrds_update_pq("secd", "comp")
-wrds_update_pq("secm", "comp", col_types = {'cshom' : 'float64'})
+wrds_update_pq("secm", "comp")
 wrds_update_pq("seg_annfund", "comp")
 wrds_update_pq("seg_customer", "comp")
 wrds_update_pq("spind_mth", "comp")
 wrds_update_pq("wrds_seg_customer", "comp")
 wrds_update_pq("wrds_segmerged", "comp")
-wrds_update_pq("wrds_ciqsymbol", "ciq",
-               col_types = {'companyid':'int32',
-                            'symbolid':'int32',
-                            'objectid':'int32'})
+wrds_update_pq("wrds_ciqsymbol", "ciq")
