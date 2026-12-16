@@ -1,0 +1,10 @@
+[project]
+name = "wrds-pq"
+version = "0.1.0"
+description = "Update local Parquet files from WRDS with db2pq."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "db2pq[sas]>=0.4.1",
+    "polars>=1.41.0",
+]

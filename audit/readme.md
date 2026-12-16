@@ -89,8 +89,7 @@ While Audit Analytics provides comprehensive data, the tables provided
 by WRDS, unfortunately, are a complete mess and the data are often not
 well-formatted. One particular issue is that the tables are very much
 *not* normalized. So there is a lot of duplicated data and tables are
-loaded with extraneous information. Also, some textual variables create
-problems. We identified the following two issues.
+loaded with extraneous information. Earlier exports also omitted some large text fields. We identified the following two issues.
 
 ### Omission of financial variables
 
@@ -105,11 +104,14 @@ primary source for Audit Analytics data). Also, the meaning of the terms
 data are very poorly documented on WRDS. So, we simply omit these
 variables when importing the data.
 
-### Omission of textual variables
+### Text fields
 
-One or two fields from each of two tables are omitted because they are
-two big to be processed by `db2pq` (due to limitaions in PyArrow or
-DuckDB):
+The DuckDB exporter in `db2pq` uses Arrow `large_string` for text.
+The following fields are now included in the main tables.
 
-- `feed17_director_and_officer_chan`: `do_change_text`
-- `feed25_comment_letters`: `cl_text`, `cl_frmt_text_html`
+- `feed17_director_and_officer_chan` includes `do_change_text`.
+- `feed25_comment_letters` includes `cl_text` and `cl_frmt_text_html`.
+
+WRDS declares each field as `varchar(32760)`.
+The export preserves the text available on WRDS.
+Longer passages in the original filings may be incomplete there.

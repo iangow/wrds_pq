@@ -3,4 +3,5 @@
 .RData
 .Ruserdata
 .env
+.venv/
 /update-notes/
