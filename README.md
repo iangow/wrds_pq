@@ -7,7 +7,7 @@ use `uv` to prepare the project environment and check the CLI version.
 uv run --locked db2pq --version
 ```
 
-The project uses `db2pq` 0.4.1 or later from PyPI.
+The project uses `db2pq` 0.5.0 or later from PyPI.
 
 Use this directory's private `.env` for the account, Parquet destination
 and archive preference. For example,
