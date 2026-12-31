@@ -8,3 +8,9 @@ dependencies = [
     "db2pq[sas]>=0.6.0",
     "polars>=1.41.0",
 ]
+
+[tool.uv]
+# Keep the PyArrow version required through db2pq on a patched release.
+constraint-dependencies = [
+    "pyarrow>=27.0.0",
+]
