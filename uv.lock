@@ -315,7 +315,7 @@ wheels = [
 
 [[package]]
 name = "db2pq"
-version = "0.5.0"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "adbc-driver-postgresql" },
@@ -325,9 +325,9 @@ dependencies = [
     { name = "pyarrow" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/02/4d/146025af0373259c657257e6fae5f9bfcd7358e346fd304dbbd6f5dce289/db2pq-0.5.0.tar.gz", hash = "sha256:ca01261bcd9050d8672063d9a45c319f2e40441a0ced32d00ed1c372a9a47803", size = 94745, upload-time = "2026-12-22T19:44:53.043Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/38/2cfb9fe04191cd55b0d62891ed23e51a679366665222984d38028e152295/db2pq-0.6.0.tar.gz", hash = "sha256:97b937192da8c03e32328c639b5f8dfb4edf26978228f06f66cdf23f5bfebfb6", size = 104989, upload-time = "2026-12-31T14:41:18.787Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/be/b24d8d85b8790efbd3f298459aefb87be638c29823d1e5a2834f9f8ef86c/db2pq-0.5.0-py3-none-any.whl", hash = "sha256:66dd82dffe64b7894e109800f0000c98aa8bccf4d96a40b5254fa3ef93f70558", size = 77360, upload-time = "2026-12-22T19:44:51.999Z" },
+    { url = "https://files.pythonhosted.org/packages/63/fc/285e7d835c2722263537ea03ac28124678328a86e43312e25c93f4899409/db2pq-0.6.0-py3-none-any.whl", hash = "sha256:f9ee9392796c53f2d128c166a6950a010dcecd1225710ef1742d73304c1d8a3f", size = 84654, upload-time = "2026-12-31T14:41:17.869Z" },
 ]
 
 [package.optional-dependencies]
@@ -642,6 +642,6 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "db2pq", extras = ["sas"], specifier = ">=0.5.0" },
+    { name = "db2pq", extras = ["sas"], specifier = ">=0.6.0" },
     { name = "polars", specifier = ">=1.41.0" },
 ]

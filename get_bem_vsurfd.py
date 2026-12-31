@@ -1,6 +1,6 @@
 """Download month-end put volatilities for Chapter 17 of Bali, Engle and Murray.
 
-Use db2pq 0.5.0 or later with WRDS_ID and DATA_DIR set and a password in .pgpass.
+Use db2pq 0.6.0 or later with WRDS_ID and DATA_DIR set and a password in .pgpass.
 The sample runs from January 1996 through November 2012.
 """
 
